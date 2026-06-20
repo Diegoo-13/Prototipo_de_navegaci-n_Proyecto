@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="489.0" prefWidth="719.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="utng.gtid2.dab.RegistrarMaterialDanadoController">
+   <children>
+      <BorderPane prefHeight="489.0" prefWidth="166.0" style="-fx-background-color: #1E3A8A;">
+         <top>
+            <VBox prefHeight="46.0" prefWidth="166.0" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox prefHeight="51.0" prefWidth="154.0">
+                     <children>
+                        <Label prefHeight="52.0" prefWidth="166.0" text="Sistema de Gestión de Materiales" textFill="WHITE">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </top>
+         <left>
+            <AnchorPane prefHeight="366.0" prefWidth="158.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Button fx:id="btnInicio" layoutX="7.0" layoutY="9.0" mnemonicParsing="false" prefHeight="15.0" prefWidth="49.0" style="-fx-background-color: #1E3A8A;" text="Inicio" textFill="WHITE" />
+                  <Button fx:id="btnMateriales" layoutX="10.0" layoutY="36.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Materiales" textFill="WHITE" />
+                  <Button fx:id="btnPrestamos" layoutX="12.0" layoutY="63.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Préstamos" textFill="WHITE" />
+                  <Button fx:id="btnDevoluciones" layoutX="11.0" layoutY="120.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Devoluciones" textFill="WHITE" />
+                  <Button fx:id="btnReportes" layoutX="15.0" layoutY="148.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Reportes" textFill="WHITE" />
+                  <Button fx:id="btnCuenta" layoutX="30.0" layoutY="406.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Cuenta" textFill="WHITE" />
+                  <Button fx:id="btnDanados" layoutX="14.0" layoutY="94.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Dañados" textFill="WHITE" />
+                  <Button fx:id="btnUsuarios" layoutX="17.0" layoutY="174.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Usuarios" textFill="WHITE" />
+                  <Button fx:id="btnConfiguracion" layoutX="11.0" layoutY="204.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Configuración" textFill="WHITE" />
+               </children>
+            </AnchorPane>
+         </left>
+      </BorderPane>
+      <VBox fx:id="VBoxListaDeMaterialesDañados" layoutX="193.0" layoutY="76.0" prefHeight="407.0" prefWidth="506.0">
+         <children>
+            <AnchorPane prefHeight="406.0" prefWidth="506.0" style="-fx-background-color: #ffffff; -fx-border-color: #E5E7EB; -fx-border-radius: 5px; -fx-border-width: 1px; -fx-background-radius: 10px;">
+               <children>
+                  <Label fx:id="lblIdMaterial" layoutX="32.0" layoutY="32.0" text="ID Material:" textFill="#374151" />
+                  <Label fx:id="lblMaterial" layoutX="32.0" layoutY="66.0" text="Material:" textFill="#374151" />
+                  <Label fx:id="lblTipo" layoutX="30.0" layoutY="98.0" text="Tipo:" textFill="#374151" />
+                  <Label fx:id="lblFechaIncidente" layoutX="29.0" layoutY="132.0" text="Fecha del incidente:" textFill="#374151" />
+                  <Label fx:id="lblReportadoPor" layoutX="33.0" layoutY="168.0" text="Reportado por:" textFill="#374151" />
+                  <Label fx:id="lblResponsable" layoutX="33.0" layoutY="205.0" text="Responsable:" textFill="#374151" />
+                  <Label fx:id="lblEstadoInicial" layoutX="31.0" layoutY="238.0" text="Estado inicial" textFill="#374151" />
+                  <Label layoutX="27.0" layoutY="278.0" text="Descripción del daño" textFill="#374151" />
+                  <TextField fx:id="txtIdMaterial" layoutX="158.0" layoutY="28.0" prefHeight="18.0" prefWidth="288.0" />
+                  <TextField fx:id="txtMaterial" layoutX="158.0" layoutY="62.0" prefHeight="2.0" prefWidth="288.0" />
+                  <TextField fx:id="txtReportadoPor" layoutX="158.0" layoutY="164.0" prefHeight="8.0" prefWidth="288.0" />
+                  <TextField fx:id="txtResponsable" layoutX="157.0" layoutY="201.0" prefHeight="0.0" prefWidth="288.0" />
+                  <TextField fx:id="txtEstadoInicial" layoutX="157.0" layoutY="235.0" prefHeight="0.0" prefWidth="288.0" />
+                  <TextArea fx:id="txtDescripcionDanio" layoutX="157.0" layoutY="272.0" prefHeight="78.0" prefWidth="294.0" />
+                  <Button fx:id="btnRegistrar" layoutX="304.0" layoutY="360.0" mnemonicParsing="false" text="Registrar" onAction="#registrarMaterialDanado" />
+                  <Button fx:id="btnRegresar" layoutX="388.0" layoutY="360.0" mnemonicParsing="false" text="Regresar" onAction="#regresarMaterialesDanados"/>
+                  <DatePicker fx:id="dpFechaIncidente" layoutX="158.0" layoutY="128.0" prefHeight="26.0" prefWidth="288.0" />
+                  <ComboBox fx:id="cmbTipo" layoutX="157.0" layoutY="94.0" prefHeight="26.0" prefWidth="288.0" />
+               </children>
+            </AnchorPane>
+         </children>
+      </VBox>
+      <Label fx:id="lblTitulo" layoutX="188.0" layoutY="14.0" prefHeight="30.0" prefWidth="254.0" text="Registrar material dañado" textFill="#374151">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSubtitulo" layoutX="188.0" layoutY="50.0" text="Completa la información para registar un nuevo material dañado" />
+   </children>
+</AnchorPane>

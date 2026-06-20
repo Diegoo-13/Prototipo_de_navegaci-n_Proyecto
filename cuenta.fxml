@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0"
+            prefWidth="600.0"
+            style="-fx-background-color:#F8FAFC;"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="utng.gtid2.dab.CuentaController">
+
+    <children>
+
+        <BorderPane prefHeight="400.0"
+                    prefWidth="155.0"
+                    style="-fx-background-color:#1E3A8A;">
+
+            <left>
+
+                <AnchorPane prefHeight="366.0" prefWidth="155.0">
+
+            <children>
+
+                <Button fx:id="btnInicio"
+                        layoutX="10.0"
+                        layoutY="10.0"
+                        text="Inicio"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirInicio"/>
+
+                <Button fx:id="btnMateriales"
+                        layoutX="10.0"
+                        layoutY="40.0"
+                        text="Materiales"
+                        textFill="WHITE"
+                        style="-fx-background-color:#2563EB;"
+                        onAction="#abrirMateriales"/>
+
+                <Button fx:id="btnPrestamos"
+                        layoutX="10.0"
+                        layoutY="70.0"
+                        text="Préstamos"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirPrestamos"/>
+
+                <Button fx:id="btnDanados"
+                        layoutX="10.0"
+                        layoutY="100.0"
+                        text="Dañados"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirMaterialesDanados"/>
+
+                <Button fx:id="btnDevoluciones"
+                        layoutX="10.0"
+                        layoutY="130.0"
+                        text="Devoluciones"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirDevoluciones"/>
+
+                <Button fx:id="btnReportes"
+                        layoutX="10.0"
+                        layoutY="160.0"
+                        text="Reportes"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirReportes"/>
+
+                <Button fx:id="btnUsuarios"
+                        layoutX="10.0"
+                        layoutY="190.0"
+                        text="Usuarios"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirUsuarios"/>
+
+                <Button fx:id="btnCuenta"
+                        layoutX="10.0"
+                        layoutY="320.0"
+                        text="Cuenta"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirCuenta"/>
+
+            </children>
+
+        </AnchorPane>
+
+            </left>
+
+        </BorderPane>
+
+        <Label layoutX="220"
+               layoutY="20"
+               text="Mi Cuenta">
+
+            <font>
+                <Font size="20"/>
+            </font>
+
+        </Label>
+
+        <Label layoutX="180" layoutY="70" text="Nombre"/>
+
+        <TextField fx:id="txtNombre"
+                   layoutX="180"
+                   layoutY="90"
+                   prefWidth="250"/>
+
+        <Label layoutX="180" layoutY="130" text="Correo"/>
+
+        <TextField fx:id="txtCorreo"
+                   layoutX="180"
+                   layoutY="150"
+                   prefWidth="250"/>
+
+        <Label layoutX="180" layoutY="190" text="Rol"/>
+
+        <TextField fx:id="txtRol"
+                   layoutX="180"
+                   layoutY="210"
+                   prefWidth="250"/>
+
+        <Label layoutX="180" layoutY="250" text="Teléfono"/>
+
+        <TextField fx:id="txtTelefono"
+                   layoutX="180"
+                   layoutY="270"
+                   prefWidth="250"/>
+
+        <Button fx:id="btnGuardar"
+                layoutX="250"
+                layoutY="330"
+                text="Guardar Cambios"/>
+
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="516.0" prefWidth="719.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="utng.gtid2.dab.NuevoPrestamoController">
+   <children>
+      <BorderPane prefHeight="516.0" prefWidth="166.0" style="-fx-background-color: #1E3A8A;">
+         <top>
+            <VBox prefHeight="46.0" prefWidth="166.0" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox prefHeight="51.0" prefWidth="154.0">
+                     <children>
+                        <Label prefHeight="52.0" prefWidth="166.0" text="Sistema de Gestión de Materiales" textFill="WHITE">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </top>
+         <left>
+            <AnchorPane prefHeight="466.0" prefWidth="158.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Button fx:id="btnInicio" layoutX="7.0" layoutY="9.0" mnemonicParsing="false" prefHeight="15.0" prefWidth="49.0" style="-fx-background-color: #1E3A8A;" text="Inicio" textFill="WHITE" />
+                  <Button fx:id="btnMateriales" layoutX="10.0" layoutY="36.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Materiales" textFill="WHITE" />
+                  <Button fx:id="btnPrestamos" layoutX="12.0" layoutY="63.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Préstamos" textFill="WHITE" />
+                  <Button fx:id="btnDevoluciones" layoutX="11.0" layoutY="120.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Devoluciones" textFill="WHITE" />
+                  <Button fx:id="btnReportes" layoutX="15.0" layoutY="148.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Reportes" textFill="WHITE" />
+                  <Button fx:id="btnCuenta" layoutX="21.0" layoutY="430.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Cuenta" textFill="WHITE" />
+                  <Button fx:id="btnDañados" layoutX="14.0" layoutY="94.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Dañados" textFill="WHITE" />
+                  <Button fx:id="btnUsuarios" layoutX="17.0" layoutY="174.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Usuarios" textFill="WHITE" />
+                  <Button fx:id="btnConfiguracion" layoutX="11.0" layoutY="204.0" mnemonicParsing="false" style="-fx-background-color: #1E3A8A;" text="Configuración" textFill="WHITE" />
+               </children>
+            </AnchorPane>
+         </left>
+      </BorderPane>
+      <VBox fx:id="VBoxListaDeMaterialesDañados" layoutX="193.0" layoutY="66.0" prefHeight="442.0" prefWidth="506.0">
+         <children>
+            <AnchorPane prefHeight="443.0" prefWidth="506.0" style="-fx-background-color: #ffffff; -fx-border-color: #E5E7EB; -fx-border-radius: 5px; -fx-border-width: 1px; -fx-background-radius: 10px;">
+               <children>
+                  <Label fx:id="lblIdPrestamo" layoutX="9.0" layoutY="14.0" text="ID préstamo" textFill="#374151" />
+                  <Label fx:id="lblMaterial" layoutX="15.0" layoutY="46.0" text="Material:" textFill="#374151" />
+                  <Label fx:id="lblCantidad" layoutX="14.0" layoutY="78.0" text="Cantidad" textFill="#374151" />
+                  <Label fx:id="lblSolicitante" layoutX="10.0" layoutY="112.0" text="Solicitante" textFill="#374151" />
+                  <Label fx:id="lblResponsableEntrega" layoutX="9.0" layoutY="147.0" text="Responsabilidad de entega" textFill="#374151" />
+                  <Label fx:id="lblFechaPrestamo" layoutX="10.0" layoutY="181.0" text="Fecha Préstamo" textFill="#374151" />
+                  <Label fx:id="lblEstadoInicial" layoutX="16.0" layoutY="278.0" text="Estado inicial:" textFill="#374151" />
+                  <Label fx:id="lblObservacion" layoutX="18.0" layoutY="311.0" text="Observación:" textFill="#374151" />
+                  <TextField fx:id="txtIdPrestamo" layoutX="173.0" layoutY="10.0" prefHeight="18.0" prefWidth="288.0" />
+                  <TextField fx:id="txtResponsableEntrega" layoutX="173.0" layoutY="143.0" prefHeight="8.0" prefWidth="288.0" />
+                  <TextField fx:id="txtHoraSalida" layoutX="175.0" layoutY="208.0" prefHeight="0.0" prefWidth="288.0" />
+                  <TextArea fx:id="txtObservacion" layoutX="173.0" layoutY="311.0" prefHeight="78.0" prefWidth="294.0" />
+                  <Button fx:id="btnRegistrarPrestamo" layoutX="173.0" layoutY="399.0" mnemonicParsing="false" text="Registrar préstamo" onAction="#registrarPrestamo"/>
+                  <Button fx:id="btnRegresar" layoutX="404.0" layoutY="399.0" mnemonicParsing="false" text="Regresar" onAction="#regresarInicio" />
+                  <TextField fx:id="txtCantidad" layoutX="173.0" layoutY="74.0" prefHeight="8.0" prefWidth="288.0" />
+                  <TextField fx:id="txtSolicitante" layoutX="173.0" layoutY="108.0" prefHeight="8.0" prefWidth="288.0" />
+                  <Label fx:id="lblFechaDevolucion" layoutX="13.0" layoutY="245.0" text="Fecha devolución:" textFill="#374151" />
+                  <Label fx:id="lblEstadoInicial11" layoutX="10.0" layoutY="212.0" text="Hora salida:" textFill="#374151" />
+                  <ComboBox fx:id="cmMaterial" layoutX="173.0" layoutY="41.0" prefHeight="26.0" prefWidth="288.0" />
+                  <DatePicker fx:id="dpFechaPrestamo" layoutX="175.0" layoutY="177.0" prefHeight="26.0" prefWidth="288.0" />
+                  <DatePicker fx:id="dpFechaDevolucion" layoutX="173.0" layoutY="240.0" prefHeight="26.0" prefWidth="288.0" />
+                  <Label fx:id="txtEstadoInicial"
+                           layoutX="175.0"
+                           layoutY="273.0"
+                           prefHeight="26.0"
+                           prefWidth="288.0"
+                           style="-fx-background-color: white; -fx-border-color: #D3D3D3; -fx-border-width: 1; -fx-padding: 5; -fx-border-radius: 3;"
+                           text="Activo" />
+                  <Button fx:id="btnLimpiar" layoutX="317.0" layoutY="399.0" mnemonicParsing="false" text="Limpiar" onAction="#limpiarFormulario" />
+               </children>
+            </AnchorPane>
+         </children>
+      </VBox>
+      <Label fx:id="lblTitulo" layoutX="176.0" layoutY="14.0" prefHeight="30.0" prefWidth="254.0" text="Nuevo Préstamo" textFill="#374151">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSubtitulo" layoutX="176.0" layoutY="44.0" text="Registra la salida de materiales para préstamo" />
+   </children>
+</AnchorPane>

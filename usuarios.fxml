@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0"
+            prefWidth="600.0"
+            style="-fx-background-color:#F8FAFC;"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="utng.gtid2.dab.UsuariosController">
+
+    <children>
+
+        <BorderPane prefHeight="400.0"
+                    prefWidth="155.0"
+                    style="-fx-background-color:#1E3A8A;">
+
+            <left>
+
+                <AnchorPane prefHeight="400.0"
+                            prefWidth="155.0">
+
+                    <children>
+
+                        <Button fx:id="btnInicio"
+                                layoutX="10.0"
+                                layoutY="10.0"
+                                text="Inicio"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirInicio"/>
+
+                        <Button layoutX="10.0"
+                                layoutY="40.0"
+                                text="Materiales"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirMateriales"/>
+
+                        <Button layoutX="10.0"
+                                layoutY="70.0"
+                                text="Préstamos"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirPrestamos"/>
+
+                        <Button layoutX="10.0"
+                                layoutY="100.0"
+                                text="Dañados"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirMaterialesDanados"/>
+
+                        <Button layoutX="10.0"
+                                layoutY="130.0"
+                                text="Devoluciones"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;" 
+                                onAction="#abrirDevoluciones"/>
+
+                        <Button layoutX="10.0"
+                                layoutY="160.0"
+                                text="Reportes"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirReportes" />
+
+                        <Button layoutX="10.0"
+                                layoutY="190.0"
+                                text="Usuarios"
+                                textFill="WHITE"
+                                style="-fx-background-color:#2563EB;"
+                                onAction="#abrirUsuarios" />
+
+                        <Button layoutX="10.0"
+                                layoutY="320.0"
+                                text="Cuenta"
+                                textFill="WHITE"
+                                style="-fx-background-color:#1E3A8A;"
+                                onAction="#abrirCuenta"/>
+
+                    </children>
+
+                </AnchorPane>
+
+            </left>
+
+        </BorderPane>
+
+        <Label layoutX="180.0"
+               layoutY="20.0"
+               text="Usuarios Registrados">
+
+            <font>
+                <Font size="18.0" />
+            </font>
+
+        </Label>
+
+        <TextField fx:id="txtBuscarUsuario"
+                   layoutX="180.0"
+                   layoutY="60.0"
+                   prefWidth="220.0"
+                   promptText="Buscar usuario..." />
+
+        <Button fx:id="btnBuscar"
+                layoutX="420.0"
+                layoutY="60.0"
+                text="Buscar" />
+
+        <Button fx:id="btnAgregar"
+                layoutX="180.0"
+                layoutY="100.0"
+                text="Agregar" />
+
+        <Button fx:id="btnEditar"
+                layoutX="270.0"
+                layoutY="100.0"
+                text="Editar" />
+
+        <Button fx:id="btnEliminar"
+                layoutX="360.0"
+                layoutY="100.0"
+                text="Eliminar" />
+
+        <TableView fx:id="tablaUsuarios"
+                   layoutX="180.0"
+                   layoutY="150.0"
+                   prefHeight="220.0"
+                   prefWidth="390.0">
+
+            <columns>
+
+                <TableColumn fx:id="colId"
+                             prefWidth="40.0"
+                             text="ID" />
+
+                <TableColumn fx:id="colNombre"
+                             prefWidth="90.0"
+                             text="Nombre" />
+
+                <TableColumn fx:id="colCorreo"
+                             prefWidth="120.0"
+                             text="Correo" />
+
+                <TableColumn fx:id="colRol"
+                             prefWidth="70.0"
+                             text="Rol" />
+
+                <TableColumn fx:id="colEstado"
+                             prefWidth="70.0"
+                             text="Estado" />
+
+            </columns>
+
+        </TableView>
+
+    </children>
+
+</AnchorPane>

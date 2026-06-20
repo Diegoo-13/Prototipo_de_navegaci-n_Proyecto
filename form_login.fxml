@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" 
+fx:controller="utng.gtid2.dab.LoginController">
+   <children>
+      <Label alignment="CENTER" layoutX="4.0" layoutY="4.0" prefHeight="35.0" prefWidth="594.0" style="-fx-background-color: #a1d1ff;" text="Autentificacion" textAlignment="CENTER" textFill="#1e3a8a">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <Label layoutX="262.0" layoutY="66.0" text="Usuario:" textFill="#1e3a8a">
+         <font>
+            <Font name="Arial Black" size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="251.0" layoutY="131.0" text="Paswword:" textFill="#1e3a8a">
+         <font>
+            <Font name="Arial Black" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtNombre"
+               layoutX="215.0"
+               layoutY="92.0" />
+
+      <TextField fx:id="txtContraseña"
+               layoutX="215.0"
+               layoutY="155.0" />
+      <Button layoutX="190.0" layoutY="230.0" mnemonicParsing="false" onAction="#iniciarSesion" style="-fx-background-color: #a1d1ff;" text="Aceptar" textFill="#1e3a8a">
+         <font>
+            <Font name="Arial Black" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="328.0" layoutY="230.0" mnemonicParsing="false" onAction="#cancelar" style="-fx-background-color: #a1d1ff;" text="Cancelar" textFill="#1e3a8a">
+         <font>
+            <Font name="Arial Black" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="251.0" layoutY="279.0" mnemonicParsing="false" style="-fx-background-color: #a1d1ff;" text="Registrarse" textFill="#1e3a8a"
+      onAction = "#iniciarUsuario">
+         <font>
+            <Font name="Arial Black" size="12.0" />
+         </font>
+      </Button>
+      <Hyperlink fx:id="hlOlvidoContrasena" layoutX="218.0" layoutY="188.0" text="¿Olvidaste tu contraseña?" textFill="#1e3a8a" 
+      onAction = "#iniciarRegistro"/>
+   </children>
+</AnchorPane>

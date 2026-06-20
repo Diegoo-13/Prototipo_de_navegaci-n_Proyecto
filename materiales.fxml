@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0"
+style="-fx-background-color:#F8FAFC;"
+xmlns="http://javafx.com/javafx/26"
+xmlns:fx="http://javafx.com/fxml/1"
+
+fx:controller="utng.gtid2.dab.MaterialesController">
+
+   <children>
+      <BorderPane prefHeight="400.0"
+            prefWidth="155.0"
+            style="-fx-background-color:#1E3A8A;">
+
+    <top>
+        <VBox>
+            <children>
+                <Label text="Sistema de Gestión de Materiales"
+                       textFill="WHITE">
+                    <font>
+                        <Font size="9"/>
+                    </font>
+                </Label>
+            </children>
+        </VBox>
+    </top>
+
+    <left>
+        <AnchorPane prefHeight="366.0" prefWidth="155.0">
+
+            <children>
+
+                <Button fx:id="btnInicio"
+                        layoutX="10.0"
+                        layoutY="10.0"
+                        text="Inicio"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirInicio"/>
+
+                <Button fx:id="btnMateriales"
+                        layoutX="10.0"
+                        layoutY="40.0"
+                        text="Materiales"
+                        textFill="WHITE"
+                        style="-fx-background-color:#2563EB;"
+                        onAction="#abrirMateriales"/>
+
+                <Button fx:id="btnPrestamos"
+                        layoutX="10.0"
+                        layoutY="70.0"
+                        text="Préstamos"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirPrestamos"/>
+
+                <Button fx:id="btnDanados"
+                        layoutX="10.0"
+                        layoutY="100.0"
+                        text="Dañados"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirMaterialesDanados"/>
+
+                <Button fx:id="btnDevoluciones"
+                        layoutX="10.0"
+                        layoutY="130.0"
+                        text="Devoluciones"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirDevoluciones"/>
+
+                <Button fx:id="btnReportes"
+                        layoutX="10.0"
+                        layoutY="160.0"
+                        text="Reportes"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirReportes"/>
+
+                <Button fx:id="btnUsuarios"
+                        layoutX="10.0"
+                        layoutY="190.0"
+                        text="Usuarios"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirUsuarios"/>
+
+                <Button fx:id="btnCuenta"
+                        layoutX="10.0"
+                        layoutY="320.0"
+                        text="Cuenta"
+                        textFill="WHITE"
+                        style="-fx-background-color:#1E3A8A;"
+                        onAction="#abrirCuenta"/>
+
+            </children>
+
+        </AnchorPane>
+    </left>
+
+</BorderPane>
+
+      <Label layoutX="180"
+
+             layoutY="20"
+
+             text="Materiales Registrados">
+
+         <font>
+
+            <Font size="18"/>
+
+         </font>
+
+      </Label>
+
+      <TextField fx:id="txtBuscarMaterial"
+
+                 layoutX="180"
+
+                 layoutY="60"
+
+                 prefWidth="220"
+
+                 promptText="Buscar material..." />
+
+      <Button fx:id="btnBuscar"
+
+              layoutX="420"
+
+              layoutY="60"
+
+              text="Buscar"
+
+              style="-fx-background-color:#2563EB;"
+
+              textFill="WHITE"/>
+
+      <Button fx:id="btnAgregar"
+
+              layoutX="180"
+
+              layoutY="100"
+
+              text="Agregar"
+
+              style="-fx-background-color:#2563EB;"
+
+              textFill="WHITE"/>
+
+      <Button fx:id="btnEditar"
+
+              layoutX="270"
+
+              layoutY="100"
+
+              text="Editar"
+
+              style="-fx-background-color:#2563EB;"
+
+              textFill="WHITE"/>
+
+      <Button fx:id="btnEliminar"
+
+              layoutX="360"
+
+              layoutY="100"
+
+              text="Eliminar"
+
+              style="-fx-background-color:#DC2626;"
+
+              textFill="WHITE"/>
+
+      <TableView fx:id="tablaMateriales"
+
+                 layoutX="180"
+
+                 layoutY="150"
+
+                 prefHeight="220"
+
+                 prefWidth="390">
+
+         <columns>
+
+            <TableColumn fx:id="colId"
+
+                         prefWidth="50"
+
+                         text="ID"/>
+
+            <TableColumn fx:id="colNombre"
+
+                         prefWidth="110"
+
+                         text="Nombre"/>
+
+            <TableColumn fx:id="colCategoria"
+
+                         prefWidth="100"
+
+                         text="Categoría"/>
+
+            <TableColumn fx:id="colCantidad"
+
+                         prefWidth="60"
+
+                         text="Cantidad"/>
+
+            <TableColumn fx:id="colEstado"
+
+                         prefWidth="70"
+
+                         text="Estado"/>
+
+         </columns>
+
+      </TableView>
+
+   </children>
+
+</AnchorPane>
